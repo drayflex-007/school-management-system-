@@ -1,6 +1,6 @@
 
 
-school_mgmt/
+repo/
 │
 ├── app.py
 ├── models.py
